@@ -132,7 +132,7 @@
     for (var i = 0; i < 8; i++) s += gras(18 + i * 26, 244, 1.0);
     s += hare(258, 208, 1.15);
     s += pil(150, 214, 206, 210, GR);
-    s += txt(96, 200, "gräs", 18, GR, 700);
+    s += txt(96, 180, "gräs", 18, GR, 700);
     s += txt(200, 282, "haren och gräset", 18);
     return svg(s);
   }
@@ -315,7 +315,7 @@
     s += rav(330, 200, 0.6);
     s += svampfig(200, 232, 1.0, RED);
     s += fisk(70, 200, 0.7, "#5c7d8c");
-    s += txt(200, 282, "många arter i skogen", 18);
+    s += txt(200, 282, "många arter i naturen", 18);
     return svg(s);
   }
 
